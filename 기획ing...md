@@ -34,3 +34,5 @@ D. 랜덤플레이  <br>
 spring security ? https://victorydntmd.tistory.com/328 <br>
 JWT (JsonWebToken) ? https://velopert.com/2389  <br>
 ㄴ jwt 디버거 https://jwt.io/
+
+일단 로그인, 인증쪽 안하고 단어장, 단어 쪽 기능부터? 
