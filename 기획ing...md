@@ -1,5 +1,11 @@
 Welcome to the my_note wiki!
 
+## BACKEND
+Spring Boot
+
+## FRONTEND
+REACT
+
 ## 필요 API 
 A. 회원 <br>
 ㄴ 1. 회원가입 <br>
