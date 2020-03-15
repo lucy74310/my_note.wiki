@@ -1,9 +1,6 @@
 Welcome to the my_note wiki!
 
 ## 필요 API 
-
-***
-
 A. 회원 <br>
 ㄴ 1. 회원가입 <br>
    2. 로그인  <br>
@@ -24,10 +21,9 @@ D. 랜덤플레이  <br>
 ㄴ 1. 단어 랜덤 리스트  <br>
 
 
-
-## 로그인 
-
 ***
 
+
+## 로그인 
 spring security ? https://victorydntmd.tistory.com/328 <br>
 JWT (JsonWebToken) ? https://velopert.com/2389  <br>
