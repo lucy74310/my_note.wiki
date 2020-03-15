@@ -5,7 +5,7 @@ Welcome to the my_note wiki!
 
 ## 필요 API 
 A. 회원
-ㄴ 1. 회원가임
+ㄴ 1. 회원가입
    2. 로그인 
 
 B. 단어장
