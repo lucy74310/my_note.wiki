@@ -1,8 +1,5 @@
 Welcome to the my_note wiki!
 
-
-#기획ing..
-
 ## 필요 API 
 A. 회원
 ㄴ 1. 회원가입
