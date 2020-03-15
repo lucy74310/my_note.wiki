@@ -19,3 +19,9 @@ C. 단어
 
 D. 랜덤플레이 
 ㄴ 1. 단어 랜덤 리스트 
+
+
+
+## 로그인 
+spring security ? https://victorydntmd.tistory.com/328
+JWT (JsonWebToken) ? https://velopert.com/2389 
